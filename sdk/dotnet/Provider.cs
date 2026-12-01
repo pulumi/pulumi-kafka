@@ -28,6 +28,7 @@ namespace Pulumi.Kafka
         /// Path to a CA certificate file to validate the server's certificate.
         /// </summary>
         [Output("caCertFile")]
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `CaCert` instead.")]
         public Output<string?> CaCertFile { get; private set; } = null!;
 
         /// <summary>
@@ -40,6 +41,7 @@ namespace Pulumi.Kafka
         /// Path to a file containing the client certificate.
         /// </summary>
         [Output("clientCertFile")]
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `ClientCert` instead.")]
         public Output<string?> ClientCertFile { get; private set; } = null!;
 
         /// <summary>
@@ -52,6 +54,7 @@ namespace Pulumi.Kafka
         /// Path to a file containing the private key that the certificate was issued for.
         /// </summary>
         [Output("clientKeyFile")]
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `ClientKey` instead.")]
         public Output<string?> ClientKeyFile { get; private set; } = null!;
 
         /// <summary>
@@ -213,6 +216,7 @@ namespace Pulumi.Kafka
         /// Path to a CA certificate file to validate the server's certificate.
         /// </summary>
         [Input("caCertFile")]
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `CaCert` instead.")]
         public Input<string>? CaCertFile { get; set; }
 
         /// <summary>
@@ -225,6 +229,7 @@ namespace Pulumi.Kafka
         /// Path to a file containing the client certificate.
         /// </summary>
         [Input("clientCertFile")]
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `ClientCert` instead.")]
         public Input<string>? ClientCertFile { get; set; }
 
         [Input("clientKey")]

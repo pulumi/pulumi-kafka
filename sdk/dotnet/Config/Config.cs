@@ -56,6 +56,7 @@ namespace Pulumi.Kafka
         /// <summary>
         /// Path to a CA certificate file to validate the server's certificate.
         /// </summary>
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `CaCert` instead.")]
         public static string? CaCertFile
         {
             get => _caCertFile.Get();
@@ -76,6 +77,7 @@ namespace Pulumi.Kafka
         /// <summary>
         /// Path to a file containing the client certificate.
         /// </summary>
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `ClientCert` instead.")]
         public static string? ClientCertFile
         {
             get => _clientCertFile.Get();
@@ -96,6 +98,7 @@ namespace Pulumi.Kafka
         /// <summary>
         /// Path to a file containing the private key that the certificate was issued for.
         /// </summary>
+        [Obsolete(@"This parameter is now deprecated and will be removed in a later release, please use `ClientKey` instead.")]
         public static string? ClientKeyFile
         {
             get => _clientKeyFile.Get();
